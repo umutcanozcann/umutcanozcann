@@ -1,6 +1,6 @@
 # HopeTech
 
-Windows software for digital forensics, device security and audio, plus a few hardware tools.
+Windows software for digital forensics, device security, audio and TV, plus a few hardware tools.
 Every program has its own page with screenshots, limits and downloads at **[hopetech.tr](https://hopetech.tr)**.
 
 [Türkçe](#türkçe)
@@ -24,12 +24,13 @@ Every program has its own page with screenshots, limits and downloads at **[hope
 | [OfflineAP](https://github.com/umutcanozcann/OfflineAP) | Wi-Fi access point whose devices reach the PC but not the internet |
 | [USBReDirector](https://github.com/umutcanozcann/USBReDirector) | Use a USB device over the internet through an encrypted tunnel |
 
-## Audio and system
+## Audio, TV and system
 
 | Program | What it does |
 |---|---|
 | [AudioEnhancer](https://github.com/umutcanozcann/AudioEnhancer) | Real-time AI and DSP audio restoration, with a live mixer |
 | [DSDPlayer](https://github.com/umutcanozcann/DSDPlayer) | Native DSD playback over ASIO |
+| [TVBeam](https://github.com/umutcanozcann/TVBeam) | Send videos, YouTube links and browser tabs from Windows to the TV on your network |
 | [HDDHealth](https://github.com/umutcanozcann/HDDHealth) | Watches disk health and SMART changes from the system tray |
 
 Licenses differ: some projects are open source, others are published for reading only. Check the `LICENSE` file in each repository.
@@ -39,11 +40,11 @@ The software write protection and read-only tools here do not replace a hardware
 
 ## Türkçe
 
-Adli bilişim, aygıt güvenliği ve ses için Windows yazılımları ve birkaç donanım aracı. Her programın ekran görüntüleri,
+Adli bilişim, aygıt güvenliği, ses ve TV için Windows yazılımları ve birkaç donanım aracı. Her programın ekran görüntüleri,
 sınırları ve indirmeleri **[hopetech.tr](https://hopetech.tr/tr/)** adresindeki kendi sayfasındadır.
 
 - **Adli bilişim:** WinFE (ağdan salt okunur disk inceleme), bdpack (delili hata düzeltmeli diske arşivleme), MirrorProbe (canlı iPhone inceleme), DeviceTopo (aygıt ve USB bağlantı haritası), TerraView (3B harita)
 - **Güvenlik ve ağ:** WriteProtect (USB yazma koruması), BLockerWiFiKey (Wi-Fi'ye bağlı BitLocker anahtarı), OfflineAP (internetsiz erişim noktası), USBReDirector (internet üzerinden USB)
-- **Ses ve sistem:** AudioEnhancer (gerçek zamanlı ses onarımı), DSDPlayer (DSD çalar), HDDHealth (disk sağlığı)
+- **Ses, TV ve sistem:** AudioEnhancer (gerçek zamanlı ses onarımı), DSDPlayer (DSD çalar), TVBeam (video ve sekmeleri TV'ye gönderme), HDDHealth (disk sağlığı)
 
 Lisanslar projeden projeye değişir; her deponun `LICENSE` dosyasına bakın. Buradaki yazılımsal koruma araçları donanımsal yazma engelleyicinin yerini tutmaz.
